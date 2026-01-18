@@ -1,0 +1,171 @@
+📋 YOUSSE - PROJECT STRUCTURE
+=============================
+
+📁 הבנת מבנה הפרויקט
+
+┌─ YouSee/                    (תיקיית הפרויקט הראשית)
+│
+├─ 📄 עיקריים:
+│  ├─ YouSee.pyw             👈 להפעלה רגילה (בלי Powershell)
+│  ├─ YouSee.py              👈 להפעלה עם Powershell (debug)
+│  ├─ install.bat            👈 מתקין אוטומטי
+│  ├─ run_yousse.bat         👈 הפעלה מהירה
+│  └─ update.bat             👈 עדכון מגיטהאב
+│
+├─ 📚 תיעוד (קרא קודם):
+│  ├─ START_HERE.txt         👈 התחל מכאן!
+│  ├─ README.md              👈 בעברית מלאה
+│  ├─ INSTALLATION.md        👈 הוראות פרטניות
+│  ├─ GITHUB_GUIDE.md        👈 גיטהאב וגרסאות
+│  ├─ SUPPORT.md             👈 צור קשר
+│  └─ config.ini             👈 הגדרות אפליקציה
+│
+├─ 🔐 גיטהאב:
+│  ├─ .gitignore             👈 קבצים שלא להעלות
+│  ├─ LICENSE                👈 רישיון MIT
+│  ├─ .github/README.md      👈 README לגיטהאב
+│  └─ setup_git.ps1          👈 הגדרת גיט
+│
+├─ 📥 תלויות:
+│  └─ requirements.txt       👈 pip install -r requirements.txt
+│
+├─ 🛠️ כלים:
+│  ├─ create_icon.py        👈 יוצר אייקון (אופציונלי)
+│  └─ Youtube.py            👈 קוד מקורי (ישן)
+│
+└─ 📂 תיקיות:
+   ├─ Downloads/            👈 הורדות יישמרו כאן
+   └─ .github/              👈 קבצי GitHub
+
+
+🚀 QUICK REFERENCE - קובץ עזר מהיר
+====================================
+
+╔══════════════════════════════════════════════════════════════════════════════╗
+
+📋 TO START (כדי להתחיל):
+
+  1. Windows:      install.bat
+  2. Mac/Linux:    python YouSee.py
+  3. Direct:       python YouSee.pyw
+
+
+🔧 FOR UPDATES (לעדכונים):
+
+  update.bat                    (Windows)
+  git pull                      (Manual)
+
+
+💾 FOR GITHUB (לגיטהאב):
+
+  setup_git.ps1                 (Windows - First time)
+  git add .                     (Add changes)
+  git commit -m "message"       (Save changes)
+  git push                      (Upload to GitHub)
+
+
+📖 FOR HELP (לעזרה):
+
+  START_HERE.txt                (What to do first)
+  README.md                     (Main documentation)
+  INSTALLATION.md               (Setup help)
+  GITHUB_GUIDE.md               (GitHub and versioning)
+
+
+🔍 KEY FEATURES (תכונות עיקריות):
+
+  ✓ ממשק בעברית
+  ✓ הורדת וידאוים ופלייליסטים
+  ✓ MP3 conversion
+  ✓ כתוביות אוטומטית
+  ✓ בחירת איכות
+  ✓ שמירת הגדרות
+
+
+⚙️ FILE PURPOSES (תפקיד כל קובץ):
+
+  YouSee.pyw      - האפליקציה (בלי terminal)
+  YouSee.py       - האפליקציה (עם terminal)
+  install.bat     - הגדרה ראשונית
+  requirements.txt- Python libraries
+  config.ini      - הגדרות אפליקציה
+  .gitignore      - מה לא להעלות לגיט
+  LICENSE         - MIT License
+  README.md       - דוקומנטציה
+  GITHUB_GUIDE.md - עבודה עם גיטהאב
+
+
+🎯 TYPICAL WORKFLOW (זרימת עבודה טיפוסית):
+
+  1. הרץ install.bat (פעם ראשונה בלבד)
+  2. לחץ דבל קליק על YouSee בשולחן העבודה
+  3. אם אתה רוצה לשנות קוד:
+     - עדכן את הקובץ
+     - הרץ YouSee.py (עם terminal) לבדיקה
+  4. כשהכל טוב:
+     - git add .
+     - git commit -m "description"
+     - git push
+
+
+📱 DOWNLOAD LOCATIONS (מיקום הורדות):
+
+  הורדות נשמרות ב: Downloads/ (בתיקיית הפרויקט)
+  או בתיקייה שתבחר ממשק האפליקציה
+
+
+🌐 GITHUB SETUP (הגדרה בגיטהאב - פעם ראשונה):
+
+  1. צור account בגיטהאב (github.com)
+  2. צור repository חדש בשם "YouSee"
+  3. הרץ: setup_git.ps1
+  4. או בצע ידנית לפי GITHUB_GUIDE.md
+
+
+✅ CHECKLIST (רשימת בדיקה):
+
+  ☐ Python 3.7+ מותקן
+  ☐ yt-dlp מותקן (pip install yt-dlp)
+  ☐ קובץ YouSee.pyw קיים
+  ☐ install.bat הרץ בהצלחה
+  ☐ אפליקציה נפתחת מהשולחן
+  ☐ הורדה של וידאו עובדת
+  ☐ גיטהאב setup בוצע (אם רוצה לשמור גרסאות)
+
+╚══════════════════════════════════════════════════════════════════════════════╝
+
+
+💡 TIP:
+   קרא את START_HERE.txt לפרטים מפורשים.
+   או קרא README.md למדריך מלא.
+
+
+🆘 TROUBLESHOOTING (בעיות):
+
+   ❌ "Python not found"
+      → התקן Python מ python.org
+      → בחר "Add to PATH"
+
+   ❌ "yt_dlp not found"
+      → הרץ: pip install yt-dlp
+
+   ❌ "Icon not found"
+      → זה רק אזהרה, לא בעיה גדולה
+      → הרץ: python create_icon.py
+
+   ❌ "Application won't open"
+      → נסה להרוץ YouSee.py במקום
+      → בדוק בConsole אם יש שגיאות
+
+
+📧 NEED HELP?
+
+   תקרא: GITHUB_GUIDE.md בשביל עזרה עם גיטהאב
+         SUPPORT.md בשביל צור קשר
+         INSTALLATION.md בשביל בעיות התקנה
+
+
+=============================
+Made with ❤️ in Israel 🇮🇱
+
+הבא לך להתחיל! 🚀
